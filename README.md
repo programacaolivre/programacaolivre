@@ -1,6 +1,6 @@
 ## 👋 Bem-vindo ao Programação Livre!
 
-Repositório oficial de códigos-fonte, projetos práticos e exemplos funcionais dos tutoriais publicados no portal **[programacaolivre.com.br](https://programacaolivre.com.br)**.
+Códigos-fonte compiláveis, projetos práticos e soluções reais de engenharia de software (Delphi, WinAPI e desenvolvimento desktop) do portal **[programacaolivre.com.br](https://programacaolivre.com.br)**.
 
 > 🚀 **Quer entender a fundo como cada código funciona?**
 > Todos os projetos aqui possuem artigos detalhados com explicação passo a passo, dicas de arquitetura e boas práticas no nosso site: **[Acessar Tutoriais Completos →](https://programacaolivre.com.br)**
