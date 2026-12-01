@@ -14,6 +14,7 @@ Códigos-fonte compiláveis, projetos práticos e soluções reais de engenharia
 * **[Ler Arquivo XLSX sem Excel](https://github.com/programacaolivre/Ler-Arquivo-XLSX-sem-Excel-Instalado)** — Unit nativa (`uLeitorXLSX.pas`) de alta performance sem dependências externas.
 * **[Pintar DBGrid sem Flicker](https://github.com/programacaolivre/PintarDBGrid-no-Delphi)** — 5 técnicas limpas para personalizar cores, zebrado e badges no `TDBGrid`.
 * **[Reproduzindo e Evitando Access Violation](https://github.com/programacaolivre/Acess-Violation-no-Delphi)** — Exemplos práticos de ponteiros `nil`, formulários e buffers `PChar`.
+* **[Criar e Consumir DLL em Delphi](https://github.com/programacaolivre/criar-e-consumir-dll-no-delphi)** - Exemplo prático de criação e consumo de DLL em Delphi.
 
 ---
 
